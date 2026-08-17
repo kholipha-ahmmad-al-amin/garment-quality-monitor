@@ -1,0 +1,17 @@
+{
+  "number": 511,
+  "name": "garment-quality-monitor",
+  "title": "Garment Quality Monitor",
+  "niche": "production defect investigation by batch",
+  "target_user": "manufacturing teams",
+  "primary_skill": "Python quality analytics",
+  "secondary_skills": "Monitor, validation, documentation, privacy-aware sample data",
+  "stack": "python",
+  "kind": "python",
+  "workflow": "monitor a stream of records and surface threshold changes for production defect investigation by batch.",
+  "input_data": "event records",
+  "expected_output": "alert cards and evidence",
+  "uniqueness": "Domain garment-quality addresses production defect investigation by batch; workflow monitor uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 52,
+  "workflow_index": 1
+}
